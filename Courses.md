@@ -7,16 +7,16 @@
 * Cognitive Load: Balance of too much and too little information.
 * Affordance: All actions that are made physically possible by the properties of an object or an environment.
 * Interaction Principles:
-** Consistency - all door handles look the same
-** Perceivability - door handles at waist level
-** Learnablility - no instructions to use door
-** Predictability - push, pull, turn?
-** Feedback - door opens, sound of me
+Consistency - all door handles look the same
+Perceivability - door handles at waist level
+Learnablility - no instructions to use door
+Predictability - push, pull, turn?
+Feedback - door opens, sound of me
 * Context: Place, time, and meaning.
 * Phases: How does the experience repeat itself.
 
-UX 2: The Human Beings
-Users are human beings.
+## UX 2: The Human Beings
+> Users are human beings.
 
 The current experience. Map it. Create Experience Map
 The Research Items
@@ -38,36 +38,40 @@ Low Fidelity: Yes make.
 Mid Fidelity: Keep good ideas.
 High Fidelity: Avoid until Evaluation is done.
 The Evaluation: Map experience now. Improved?
-UX 3: The Now & The Next
-Nothing is so perfect. It cannot be improved.
 
-Design Systems: Stop designing screens, start designing systems.
-UX Portfolio: Your body of work.
-Your Projects: Which projects showcase you best?
+## UX 3: The Now & The Next
+> Nothing is so perfect. It cannot be improved.
+
+* Design Systems: Stop designing screens, start designing systems.
+* UX Portfolio: Your body of work.
+* Your Projects: Which projects showcase you best?
 Mentor/Peer/Colleague/Groups: Find someone who works in these fields.
-Jobs: Find work. Do work while searching for work.
-Strength: What are most skilled at?
-Weaknesses: What do you need to get better at?
-Future of:
+* Jobs: Find work. Do work while searching for work.
+* Strength: What are most skilled at?
+* Weaknesses: What do you need to get better at?
+* Future of:
 Industry
 Methods
 Tools
 Types of Projects
 Benefit to Human Beings
-Tools
+
+## Tools
+
 Also too many to list. Thankfully, there is [UX Tools].
 
-Resources
+## Resources
+
 Simply too many to list. Vet your sources. Is is reputable? Do they have a history in fields related to UX? Is it published regularly? Who links to these resources? Get to know who’s working in this field. Become familiar with their names. 
 
-User Experience Team of One
-Lynda.com
-Hack Design
-Smashing Magazine
-UXDesign.cc
-UX Pin
-InVision
-Web Field Manual
-UXTools.co
-O’Reilly Design
-Anything related to Jared Spool
+## User Experience Team of One
+* Lynda.com
+* Hack Design
+* Smashing Magazine
+* UXDesign.cc
+* UX Pin
+* InVision
+* Web Field Manual
+* UXTools.co
+* O’Reilly Design
+* Anything related to Jared Spool
